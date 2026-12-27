@@ -1,0 +1,26 @@
+rank,university,city,TLR,RPC,GO,perception,engineering_fit,score
+1,BITS Pilani,Pilani,72.16,63.27,77.74,27.41,1.0,73.09
+2,Vellore Institute of Technology,Vellore,60.55,59.53,83.42,41.16,1.0,72.74
+3,Amrita Vishwa Vidyapeetham,Coimbatore,76.85,51.06,81.91,30.67,1.0,71.29
+4,SRM Institute of Science and Technology,Chennai,70.31,54.56,82.47,20.28,1.0,70.44
+5,Chandigarh University,Mohali,65.11,49.13,78.05,22.48,1.0,67.36
+6,KIIT,Bhubaneswar,74.01,43.99,80.53,8.46,1.0,66.25
+7,Lovely Professional University,Phagwara,58.1,49.4,69.31,23.88,1.0,64.79
+8,Thapar Institute of Engineering and Technology,Patiala,68.42,45.12,72.16,11.36,1.0,64.37
+9,KL University,Vaddeswaram,69.03,45.33,73.12,3.89,1.0,63.97
+10,Kalasalingam Academy,Krishnankoil,70.43,36.39,74.68,10.42,1.0,62.46
+11,SASTRA,Thanjavur,71.76,36.5,74.04,8.46,1.0,62.37
+12,UPES,Dehradun,62.97,45.6,60.78,19.52,1.0,62.23
+13,Graphic Era University,Dehradun,60.52,41.01,62.97,30.47,1.0,62.02
+14,Manipal Academy of Higher Education,Manipal,79.44,61.76,78.52,20.28,0.5,60.68
+15,Shiv Nadar University,Greater Noida,72.19,26.47,65.82,13.78,1.0,58.31
+16,Sathyabama Institute,Chennai,61.34,31.31,68.96,9.13,1.0,58.3
+17,Manipal University Jaipur,Jaipur,63.48,33.8,64.04,7.11,1.0,58.18
+18,Siksha 'O' Anusandhan,Bhubaneswar,75.45,42.48,77.23,28.87,0.5,54.89
+19,Amity University,Noida,62.88,55.83,74.32,7.11,0.5,54.26
+20,Symbiosis International,Pune,73.49,38.34,72.97,23.19,0.5,51.94
+21,Christ University,Bengaluru,56.19,28.34,65.44,37.84,0.5,46.3
+22,NMIMS,Mumbai,72.53,26.72,65.25,3.89,0.5,44.83
+23,Bharath Institute of Higher Education,Chennai,71.35,21.13,70.62,8.46,0.5,44.51
+24,Saveetha Institute of Medical and Technical Sciences,Chennai,76.12,56.28,73.63,6.42,0.0,43.67
+25,JSS Academy of Higher Education and Research,Mysuru,76.72,35.68,71.51,14.64,0.0,37.98

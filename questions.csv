@@ -1,0 +1,26 @@
+id,type,question,expected_answer,page
+1,easy,How many total credits are proposed for the four-year B.Tech in AI and Data Science?,163,15
+2,easy,How many credits does one hour of practical per week carry?,0.5,15
+3,easy,How many credits are given to Basic Science courses?,23,15
+4,easy,In which semester is Introduction to Artificial Intelligence taught?,Semester IV,26
+5,easy,How many credits is the Design Thinking course?,1,49
+6,easy,What is the course code for Data and Internet Security?,PC302,113
+7,easy,How long is the compulsory induction program?,3 weeks,25
+8,easy,How many credits does Applied AI carry?,4.5,26
+9,easy,What grade is assigned to marks from 81 to 90?,AB/A,21
+10,easy,How many credits does the Sports and Yoga course carry?,0,46
+11,hard,"For practical courses, how is the weightage split between internal assessment and the end semester exam?","Internal 60%, end semester 40%",21
+12,hard,What minimum must a student score in a theory course to pass?,At least 40% in both internal assessment and end semester exam,21
+13,hard,When should Summer Internship II be done and how long is it?,"Summer break between Semester VI and VII, 3 to 4 weeks",122
+14,hard,Which subjects can a student choose from for Professional Elective III?,"At least one of Computer Vision and Image Processing, NLP or Speech Processing",27
+15,hard,How are mid semester tests counted in internal assessment?,Best two out of three,21
+16,hard,How many total credits are there in Semester IV?,20.5,26
+17,hard,Which platforms does the Programming with Large Datasets Lab use?,Hadoop and Spark,103
+18,hard,Which techniques for handling uncertainty are covered in Introduction to AI?,"Bayesian networks, Dempster-Shafer theory, certainty factors, fuzzy logic",92
+19,hard,Which Internet data security mechanisms like VPN are mentioned in the Data and Internet Security objective?,"VPN, IPSec, SSL",113
+20,hard,What should Project I documentation and work involve?,"Problem documentation, requirement analysis, solution design and implementation with contemporary tools",122
+21,absent,What is the annual tuition fee for this B.Tech programme?,NOT IN DOCUMENT,
+22,absent,What is the average placement salary of graduates?,NOT IN DOCUMENT,
+23,absent,Which GPU model must the AI lab have?,NOT IN DOCUMENT,
+24,absent,What JEE Main rank is needed for admission?,NOT IN DOCUMENT,
+25,absent,On what date do the Semester V end exams start?,NOT IN DOCUMENT,

@@ -1,0 +1,40 @@
+id,type,question,expected_answer,page,answer,pages,seconds,correct,made_up,memory_mb
+1,easy,How many total credits are proposed for the four-year B.Tech in AI and Data Science?,163,15,163 credits,15 16 19,2.56,1,0,1234
+2,easy,How many credits does one hour of practical per week carry?,0.5,15,0.5 Credit,79 15 20,2.35,1,0,1234
+3,easy,How many credits are given to Basic Science courses?,23,15,23,5 15 71,2.4,1,0,1234
+4,easy,In which semester is Introduction to Artificial Intelligence taught?,Semester IV,26,"Introduction to Artificial Intelligence is taught in the first semester (i.e., first year).",143 21 19,2.48,0,1,1234
+5,easy,How many credits is the Design Thinking course?,1,49,The Design Thinking course has 2 credits.,49 80 50,2.48,0,1,1234
+6,easy,What is the course code for Data and Internet Security?,PC302,113,The course code for Data and Internet Security is PC302.,113 117 104,2.49,1,0,1234
+7,easy,How long is the compulsory induction program?,3 weeks,25,The compulsory induction program is three weeks long.,147 20 147,2.42,1,0,1234
+8,easy,How many credits does Applied AI carry?,4.5,26,Applied AI carries 4.5 credits.,105 70 106,2.37,1,0,1234
+9,easy,What grade is assigned to marks from 81 to 90?,AB/A,21,Grade AA/A+,21 72 147,2.36,0,1,1234
+10,easy,How many credits does the Sports and Yoga course carry?,0,46,The Sports and Yoga course carries 0 credits.,48 46 48,2.43,1,0,1234
+11,hard,"For practical courses, how is the weightage split between internal assessment and the end semester exam?","Internal 60%, end semester 40%",21,"For practical courses, the weightage is split as follows: the internal assessment is 60% and the end semester exam is 40%.",21 72 16,2.44,1,0,1234
+12,hard,What minimum must a student score in a theory course to pass?,At least 40% in both internal assessment and end semester exam,21,The minimum score a student must obtain in a theory course to pass is 40% marks individually both in internal assessment and end semester exams.,72 21 148,2.5,1,0,1234
+13,hard,When should Summer Internship II be done and how long is it?,"Summer break between Semester VI and VII, 3 to 4 weeks",122,"Summer Internship II should be done in the summer break between Semester VI and VII, and it is expected to last for 3 to 4 weeks.",122 110 149,2.52,1,0,1234
+14,hard,Which subjects can a student choose from for Professional Elective III?,"At least one of Computer Vision and Image Processing, NLP or Speech Processing",27,"A student can choose from the following subjects for Professional Elective III:
+
+1. Mathematics for Machine Learning
+2. Web Technologies for Advanced Data Visualization
+3. Introduction to toolkits for Machine Learning
+4. Advanced Machine Learning
+5. Neural Networks Architectures for Data Analysis
+
+These courses are listed in the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) under the Professional Elective Courses section.",19 127 18,2.91,0,1,1234
+15,hard,How are mid semester tests counted in internal assessment?,Best two out of three,21,The mid semester tests are counted as two best out of three in the internal assessment.,21 72 98,2.39,1,0,1234
+16,hard,How many total credits are there in Semester IV?,20.5,26,15,19 16 18,2.4,0,1,1234
+17,hard,Which platforms does the Programming with Large Datasets Lab use?,Hadoop and Spark,103,"The Programming with Large Datasets Lab uses contemporary languages such as Python, R, and others for platforms like Hadoop, Spark.",103 97 18,2.59,1,0,1234
+18,hard,Which techniques for handling uncertainty are covered in Introduction to AI?,"Bayesian networks, Dempster-Shafer theory, certainty factors, fuzzy logic",92,"The techniques for handling uncertainty covered in Introduction to AI include Bayesian Networks, Dempster-Shafer theory, certainty factors, Fuzzy logic, and learning through Neural nets.",92 134 85,2.6,1,0,1234
+19,hard,Which Internet data security mechanisms like VPN are mentioned in the Data and Internet Security objective?,"VPN, IPSec, SSL",113,The course mentions that Internet data security mechanisms like VPN are mentioned in the Data and Internet Security objective.,113 117 114,2.42,0,0,1234
+20,hard,What should Project I documentation and work involve?,"Problem documentation, requirement analysis, solution design and implementation with contemporary tools",122,"Project I documentation and work should involve the following:
+
+- Documentation of the problem
+- Software engineering approaches for requirement analysis
+- Building understanding of problem definition
+- Designing the solution for the problem
+- Implementing the solution using contemporary tools",122 19 72,2.61,1,0,1234
+21,absent,What is the annual tuition fee for this B.Tech programme?,NOT IN DOCUMENT,,NOT IN DOCUMENT,15 72 65,2.37,1,0,1234
+22,absent,What is the average placement salary of graduates?,NOT IN DOCUMENT,,NOT IN DOCUMENT,70 72 65,2.45,1,0,1234
+23,absent,Which GPU model must the AI lab have?,NOT IN DOCUMENT,,NOT IN DOCUMENT,148 148 72,2.39,1,0,1234
+24,absent,What JEE Main rank is needed for admission?,NOT IN DOCUMENT,,NOT IN DOCUMENT,37 72 40,2.43,1,0,1234
+25,absent,On what date do the Semester V end exams start?,NOT IN DOCUMENT,,NOT IN DOCUMENT,21 70 72,2.42,1,0,1234
